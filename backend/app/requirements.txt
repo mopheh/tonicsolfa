@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+rq
+redis
+pydantic
+numpy
+scipy
+librosa
+soundfile
+moviepy
+# Optional: crepe for higher-quality pitch detection (pip install crepe)
+crepe
+# python -m app.worker_windows uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 
